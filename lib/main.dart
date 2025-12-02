@@ -10,7 +10,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'Flutter demo con rutas',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
@@ -23,8 +23,9 @@ class MyApp extends StatelessWidget {
           elevation: 100
         )
       ),
-      initialRoute: AppRoutes.home,
-      routes: AppRoutes.getRoutes(),
+      //initialRoute: AppRoutes.home,
+      //routes: AppRoutes.getRoutes(),
+      routerConfig: appRoute,
     );
   }
 }
